@@ -1,0 +1,53 @@
+body {
+    padding: 1rem;
+    border: 1rem groove brown;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    padding-left: 1rem;
+    color: brown;
+}
+
+hr {
+    width: 99%
+}
+
+button {
+    box-shadow: 1rem 1rem 1rem silver;
+}
+
+#pics {
+    border: .75rem double black;
+    max-width: 60%;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: contain;
+}
+
+#message {
+    color: red;
+}
+
+#status,
+#loadImagesLocal,
+#loadImagesJSON,
+#iterateImages,
+#slideshow {
+    padding: .5rem;
+    border: 1px solid black;
+}
+
+#displayPhoto {
+    width: 70%
+}
+
+#jsonFile {
+    width: 70%
+}
